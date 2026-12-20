@@ -1,0 +1,8 @@
+<!doctype html><html lang=de><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Orbita · Reise ins All</title>
+<style>
+body{background:#040612;color:white;margin:0;font:16px system-ui;overflow:hidden}canvas{position:absolute;inset:0;z-index:-1;touch-action:none;cursor:grab}header,footer{position:absolute;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between}header{top:5%}b,small{letter-spacing:.23em;font-size:12px}small{color:#8aeade}button{background:#101627bb;border:1px solid #ffffff40;color:white;border-radius:30px;font:600 16px system-ui;min-width:50px;height:50px;cursor:pointer}button:hover,#vr{background:#a0f4e3;color:#071321}#vr{padding:0 22px}main{position:absolute;left:6%;top:38%;pointer-events:none;text-shadow:0 2px 15px black}h1{font-size:7vw;font-weight:450;letter-spacing:-.06em;margin:4px 0}p{line-height:1.55;max-width:26vw;color:#dae1f1}footer{bottom:6%;color:#acb5cb;font-size:14px}#next{padding:0 22px;margin-left:8px}#msg{position:absolute;right:5%;top:14%;background:#151c30;max-width:310px}#msg:not(:empty){padding:15px}
+@media(max-aspect-ratio: 11/10){main{top:60%}h1{font-size:10vw}p{max-width:90vw;font-size:14px}footer{bottom:3%}footer span{display:none}}
+</style>
+<header><b>◉　ORBITA</b><button id=vr>VR starten</button></header>
+<main><small></small><h1></h1><p></p></main>
+<footer><span>Ziehen zum Drehen　 ·　 ← → Station wechseln</span><div><button id=prev aria-label=Zurück>←</button><button id=next></button></div></footer><div id=msg></div><script>
